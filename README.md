@@ -20,4 +20,4 @@ entregable_2_api/
     └── verificacion_api_http_validador_contrasenas_grupo06.ipynb
 ```
 
-Cada notebook reúne el código y el material de evaluación de su entregable. No hay módulos de aplicación independientes ni manifiestos de dependencias en los archivos recibidos.
+Cada notebook reúne el código y el material de evaluación de su entregable.
