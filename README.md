@@ -15,6 +15,7 @@ El [plan de pruebas](plan_de_pruebas.md) reúne el alcance, los criterios de ace
 
 ```text
 plan_de_pruebas.md
+requirements.txt
 entregable_1_consola/
 ├── README.md
 └── pruebas/
@@ -31,4 +32,10 @@ Una contraseña debe tener entre 1 y 64 caracteres y no contener espacios. La ev
 
 ## Ejecución
 
-Abre el notebook del entregable que quieras revisar en Jupyter y ejecuta sus celdas en orden. El notebook de consola requiere Python y `pandas`; `matplotlib` es opcional para el gráfico del cronograma. El notebook de API requiere Python 3.9 o posterior y levanta un servidor local durante las pruebas.
+Instala el entorno desde la raíz del repositorio:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Después abre el notebook del entregable que quieras revisar en Jupyter y ejecuta sus celdas en orden. La API requiere Python 3.9 o posterior y levanta un servidor local durante las pruebas. `matplotlib` es opcional y solo se usa para el gráfico del cronograma.

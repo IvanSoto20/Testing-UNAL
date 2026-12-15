@@ -2,6 +2,15 @@
 
 La API local ofrece operaciones para iniciar y administrar sesiones, evaluar contraseñas y consultar el resumen privado de una sesión. El notebook implementa el servidor y lo prueba mediante solicitudes HTTP reales, sin una interfaz gráfica.
 
+## Características
+
+- Crea, consulta, actualiza y elimina sesiones de evaluación.
+- Evalúa contraseñas y devuelve los cinco criterios, la fortaleza, las advertencias y las sugerencias.
+- Valida tipos y límites de los datos recibidos y comunica los errores mediante códigos HTTP y respuestas JSON.
+- Protege el resumen de cada sesión con autenticación y autorización por propietario.
+- Evita almacenar las contraseñas evaluadas y mantiene un contador por sesión.
+- Incluye pruebas de contrato, seguridad, privacidad y propiedades HTTP.
+
 ## Rutas y respuestas
 
 | Método | Ruta | Respuestas documentadas | Función |
@@ -35,6 +44,8 @@ Las fichas y sesiones incluidas en el cuaderno son datos de prueba locales, no c
 ## Pruebas y ejecución
 
 [`pruebas/verificacion_api_http_validador_contrasenas_grupo06.ipynb`](pruebas/verificacion_api_http_validador_contrasenas_grupo06.ipynb) contiene 32 métodos de prueba distribuidos en seis suites `unittest`. Algunos métodos agrupan casos mediante `subTest`. La cobertura incluye consulta inicial, ciclos de sesión, validación y límites, clasificación, contrato JSON, autenticación y privacidad, propiedades de métodos HTTP y tiempo de respuesta.
+
+Desde la raíz del repositorio, prepara Jupyter con `python -m pip install -r requirements.txt`. El servidor de la API usa la biblioteca estándar de Python; para el notebook se requiere Python 3.9 o posterior.
 
 1. Abre el notebook en Jupyter.
 2. Confirma que el entorno use Python 3.9 o posterior.

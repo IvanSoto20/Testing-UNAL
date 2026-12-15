@@ -2,6 +2,15 @@
 
 La aplicación de consola recibe una contraseña, verifica sus reglas de composición y comunica su nivel de fortaleza. El notebook incluye la implementación, el diseño de pruebas y la comparación entre las versiones 1.0 y 1.1.
 
+## Características
+
+- Flujo interactivo de bienvenida, ingreso de contraseña, resultado y decisión de continuar o salir.
+- Validación de longitud y espacios antes de evaluar.
+- Evaluación independiente de cinco criterios y presentación de su cumplimiento.
+- Clasificación de fortaleza, detección de contraseñas comunes, advertencias y sugerencias.
+- Conteo de contraseñas válidas evaluadas durante la sesión.
+- Suite de regresión de 26 casos aplicada a las versiones 1.0 y 1.1.
+
 ## Reglas de evaluación
 
 - Longitud permitida: de 1 a 64 caracteres; no se aceptan espacios.
@@ -20,8 +29,10 @@ El [plan de pruebas del proyecto](../plan_de_pruebas.md) detalla los casos, los 
 
 ## Cómo ejecutar
 
+Desde la raíz del repositorio, instala las dependencias con `python -m pip install -r requirements.txt`. Luego:
+
 1. Abre el notebook en Jupyter o Google Colab.
 2. Ejecuta las celdas en orden. Para probar el flujo interactivo, utiliza la celda de demostración indicada dentro del cuaderno.
 3. La suite automatizada ejecuta los mismos casos sobre las versiones 1.0 y 1.1.
 
-Se requiere Python, Jupyter o Google Colab y `pandas`. `matplotlib` solo es necesario para generar el gráfico del cronograma. Las pruebas automatizadas usan `unittest`.
+Las pruebas usan `unittest`. `matplotlib` solo se necesita para generar el gráfico del cronograma.

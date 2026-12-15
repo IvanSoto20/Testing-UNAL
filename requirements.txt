@@ -1,0 +1,8 @@
+# Entorno para ejecutar los cuadernos Jupyter
+jupyter
+
+# Presentación de tablas en el cuaderno de consola
+pandas
+
+# Opcional: gráfico del cronograma del plan
+matplotlib
