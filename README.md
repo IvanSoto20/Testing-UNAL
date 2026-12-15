@@ -20,4 +20,4 @@ entregable_2_api/
     └── verificacion_api_http_validador_contrasenas_grupo06.ipynb
 ```
 
-Cada notebook reúne el código y el material de evaluación de su entregable.
+El código del evaluador y las comprobaciones correspondientes están organizados en cuadernos Jupyter.

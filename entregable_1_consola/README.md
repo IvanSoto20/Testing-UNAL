@@ -11,5 +11,3 @@ La versión 1.0 tiene fallas sembradas intencionalmente para ilustrar su detecci
 ## Cómo revisarlo
 
 Abre el cuaderno en Jupyter y corre sus celdas de arriba hacia abajo. Necesita Python y `pandas`; `matplotlib` solo se usa de manera opcional para el gráfico del cronograma. Una de sus celdas permite interactuar con el validador.
-
-El programa está definido dentro del notebook; no se recibió un paquete de código de consola por separado.
