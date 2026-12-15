@@ -1,23 +1,23 @@
-# Validador de contraseñas — Grupo 06
+# Evaluador de contraseñas | Grupo 06
 
-Proyecto de Testing de software de la Universidad Nacional de Colombia. El material disponible documenta una aplicación de consola para evaluar contraseñas y una API HTTP local para el mismo sistema.
+Proyecto de Testing de software de la Universidad Nacional de Colombia. Los entregables muestran el evaluador de contraseñas en consola y su servicio HTTP local.
 
-## Contenido
+## Entregables del proyecto
 
-| Carpeta | Qué encontrarás |
+| Ubicación | Material |
 | --- | --- |
-| [`parte1_app/`](parte1_app/README.md) | Notebook con la aplicación de consola y su plan de pruebas |
-| [`parte2_api/`](parte2_api/README.md) | Notebook con la API local y sus pruebas HTTP |
+| [`entregable_1_consola/`](entregable_1_consola/README.md) | Aplicación interactiva y estrategia de verificación |
+| [`entregable_2_api/`](entregable_2_api/README.md) | Servicio HTTP y comprobaciones de su API |
 
-## Organización
+## Mapa de recursos
 
 ```text
-parte1_app/
-└── testing/
-    └── Plan_de_Pruebas_Grupo06_Validador_de_Contraseñas.ipynb
-parte2_api/
-└── testing/
-    └── Pruebas_API_Grupo06_Validador_de_Contrasenas.ipynb
+entregable_1_consola/
+└── pruebas/
+    └── planificacion_casos_validador_contrasenas_grupo06.ipynb
+entregable_2_api/
+└── pruebas/
+    └── verificacion_api_http_validador_contrasenas_grupo06.ipynb
 ```
 
-La aplicación de consola y el servidor de la API están incluidos dentro de sus respectivos notebooks; no se recibieron archivos de código fuente independientes ni manifiestos de dependencias.
+Cada notebook reúne el código y el material de evaluación de su entregable. No hay módulos de aplicación independientes ni manifiestos de dependencias en los archivos recibidos.
