@@ -16,7 +16,7 @@ La aplicación de consola recibe una contraseña, verifica sus reglas de composi
 
 [`pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb`](pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb) contiene la aplicación y 26 casos automatizados con `unittest`. La versión 1.0 incluye defectos sembrados para el ejercicio de detección; el cuaderno registra 19 de 26 casos aprobados y cuatro defectos. En la versión 1.1 se registran 26 de 26 casos aprobados.
 
-El [plan de pruebas del proyecto](../PLAN_DE_PRUEBAS.md) detalla los casos, los criterios de salida y el análisis de riesgos.
+El [plan de pruebas del proyecto](../plan_de_pruebas.md) detalla los casos, los criterios de salida y el análisis de riesgos.
 
 ## Cómo ejecutar
 

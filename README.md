@@ -9,12 +9,12 @@ Proyecto de Testing de software de la Universidad Nacional de Colombia. El siste
 | [Consola](entregable_1_consola/README.md) | Aplicación interactiva, casos de prueba y resultados para las versiones 1.0 y 1.1. |
 | [API HTTP](entregable_2_api/README.md) | Servicio local, contrato de rutas y pruebas automatizadas mediante peticiones HTTP. |
 
-El [plan de pruebas](PLAN_DE_PRUEBAS.md) reúne el alcance, los criterios de aceptación, el conjunto de casos de consola, la estrategia para la API, los riesgos y el cronograma.
+El [plan de pruebas](plan_de_pruebas.md) reúne el alcance, los criterios de aceptación, el conjunto de casos de consola, la estrategia para la API, los riesgos y el cronograma.
 
 ## Estructura
 
 ```text
-PLAN_DE_PRUEBAS.md
+plan_de_pruebas.md
 entregable_1_consola/
 ├── README.md
 └── pruebas/
