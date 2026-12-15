@@ -1,23 +1,34 @@
 # Evaluador de contraseñas | Grupo 06
 
-Proyecto de Testing de software de la Universidad Nacional de Colombia. Los entregables muestran el evaluador de contraseñas en consola y su servicio HTTP local.
+Proyecto de Testing de software de la Universidad Nacional de Colombia. El sistema evalúa contraseñas desde una aplicación de consola y ofrece el mismo flujo mediante una API HTTP local.
 
-## Entregables del proyecto
+## Entregables
 
-| Ubicación | Material |
+| Entregable | Descripción |
 | --- | --- |
-| [`entregable_1_consola/`](entregable_1_consola/README.md) | Aplicación interactiva y estrategia de verificación |
-| [`entregable_2_api/`](entregable_2_api/README.md) | Servicio HTTP y comprobaciones de su API |
+| [Consola](entregable_1_consola/README.md) | Aplicación interactiva, casos de prueba y resultados para las versiones 1.0 y 1.1. |
+| [API HTTP](entregable_2_api/README.md) | Servicio local, contrato de rutas y pruebas automatizadas mediante peticiones HTTP. |
 
-## Mapa de recursos
+El [plan de pruebas](PLAN_DE_PRUEBAS.md) reúne el alcance, los criterios de aceptación, el conjunto de casos de consola, la estrategia para la API, los riesgos y el cronograma.
+
+## Estructura
 
 ```text
+PLAN_DE_PRUEBAS.md
 entregable_1_consola/
+├── README.md
 └── pruebas/
     └── planificacion_casos_validador_contrasenas_grupo06.ipynb
 entregable_2_api/
+├── README.md
 └── pruebas/
     └── verificacion_api_http_validador_contrasenas_grupo06.ipynb
 ```
 
-El código del evaluador y las comprobaciones correspondientes están organizados en cuadernos Jupyter.
+## Reglas principales
+
+Una contraseña debe tener entre 1 y 64 caracteres y no contener espacios. La evaluación revisa cinco condiciones: longitud mínima de ocho caracteres, mayúscula, minúscula, número y símbolo. El resultado es **fuerte** con cinco condiciones cumplidas, **media** con tres o cuatro y **débil** con dos o menos. Las contraseñas incluidas en la lista de comunes siempre se clasifican como débiles.
+
+## Ejecución
+
+Abre el notebook del entregable que quieras revisar en Jupyter y ejecuta sus celdas en orden. El notebook de consola requiere Python y `pandas`; `matplotlib` es opcional para el gráfico del cronograma. El notebook de API requiere Python 3.9 o posterior y levanta un servidor local durante las pruebas.

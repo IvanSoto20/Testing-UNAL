@@ -1,13 +1,27 @@
 # Entregable 1: Validador por consola
 
-Este entregable presenta el **Validador de contraseñas** del Grupo 06 y su estrategia de verificación, organizada alrededor de 19 requisitos funcionales.
+La aplicación de consola recibe una contraseña, verifica sus reglas de composición y comunica su nivel de fortaleza. El notebook incluye la implementación, el diseño de pruebas y la comparación entre las versiones 1.0 y 1.1.
 
-## Cuaderno incluido
+## Reglas de evaluación
 
-- [`pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb`](pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb): reúne la aplicación de consola, las versiones 1.0 y 1.1, los casos y datos de evaluación, el seguimiento de defectos y la comprobación de regresión.
+- Longitud permitida: de 1 a 64 caracteres; no se aceptan espacios.
+- Se evalúan cinco condiciones: al menos 8 caracteres, una letra mayúscula, una minúscula, un número y un símbolo que no sea letra, número ni espacio.
+- Cada condición se informa como `cumple` o `no cumple`.
+- La clasificación es `fuerte` con 5 condiciones, `media` con 3 o 4 y `débil` con 2 o menos.
+- Una contraseña de la lista de comunes siempre es `débil`, sin distinguir mayúsculas de minúsculas, y recibe una advertencia.
+- Si no es fuerte, se presenta una sugerencia por cada condición incumplida.
+- La sesión permite volver a evaluar o salir; al salir muestra cuántas contraseñas se evaluaron. Las entradas inválidas no incrementan ese total.
 
-La versión 1.0 tiene fallas sembradas intencionalmente para ilustrar su detección y corrección. Por esa razón, algunos resultados de esa versión son fallidos a propósito; el cuaderno también evalúa la versión 1.1.
+## Cuaderno y resultados
 
-## Cómo revisarlo
+[`pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb`](pruebas/planificacion_casos_validador_contrasenas_grupo06.ipynb) contiene la aplicación y 26 casos automatizados con `unittest`. La versión 1.0 incluye defectos sembrados para el ejercicio de detección; el cuaderno registra 19 de 26 casos aprobados y cuatro defectos. En la versión 1.1 se registran 26 de 26 casos aprobados.
 
-Abre el cuaderno en Jupyter y corre sus celdas de arriba hacia abajo. Necesita Python y `pandas`; `matplotlib` solo se usa de manera opcional para el gráfico del cronograma. Una de sus celdas permite interactuar con el validador.
+El [plan de pruebas del proyecto](../PLAN_DE_PRUEBAS.md) detalla los casos, los criterios de salida y el análisis de riesgos.
+
+## Cómo ejecutar
+
+1. Abre el notebook en Jupyter o Google Colab.
+2. Ejecuta las celdas en orden. Para probar el flujo interactivo, utiliza la celda de demostración indicada dentro del cuaderno.
+3. La suite automatizada ejecuta los mismos casos sobre las versiones 1.0 y 1.1.
+
+Se requiere Python, Jupyter o Google Colab y `pandas`. `matplotlib` solo es necesario para generar el gráfico del cronograma. Las pruebas automatizadas usan `unittest`.
